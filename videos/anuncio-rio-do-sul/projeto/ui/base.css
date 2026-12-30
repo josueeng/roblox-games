@@ -1,0 +1,17 @@
+@font-face{font-family:M;src:url(../fonts/node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2);font-weight:200 800}
+@font-face{font-family:F;src:url(../fonts/node_modules/@fontsource-variable/fraunces/files/fraunces-latin-full-normal.woff2);font-weight:100 900}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+html,body{background:transparent;overflow:hidden}body{font-family:M,sans-serif;color:#0c1c2a}
+/* ---- site da confeitaria (base 390 px) ---- */
+.site{position:relative;width:390px;height:1500px;background:#fffaf5;color:#3a0d19;font-family:M;overflow:hidden}
+.site .ab{position:absolute}
+.site h1{font:560 45px/46px F;letter-spacing:-1.35px;font-variation-settings:'SOFT' 30,'WONK' 0,'opsz' 100}
+.site h2{font:560 27px/32px F;letter-spacing:-.6px;font-variation-settings:'SOFT' 30,'WONK' 0,'opsz' 60}
+.site p{font:500 15.5px/23px M;color:#6d4a52}
+.site .card{border-radius:18px;overflow:hidden;background:#f6e6e2}
+.site .card img,.site .foto img{width:100%;height:100%;object-fit:cover;display:block}
+.site .leg{font:700 15px/20px M;letter-spacing:-.1px}
+.site .cta{border-radius:30px;background:#1a9f56;color:#fff;font:700 17.5px M;letter-spacing:-.2px;display:flex;align-items:center;justify-content:center;gap:10px}
+.site .topo{height:58px;display:flex;align-items:center;padding:0 20px;background:#fffaf5}
+.site .marca{font:600 20px F;letter-spacing:-.5px;font-variation-settings:'SOFT' 30,'WONK' 0,'opsz' 40}
+@font-face{font-family:D;src:url(../fonts/node_modules/@fontsource/dm-mono/files/dm-mono-latin-400-normal.woff2)}

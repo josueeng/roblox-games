@@ -1,47 +1,49 @@
 # Relatório de qualidade
 
-Nota: **9,4 de 10**, sem item bloqueante. É uma autoavaliação pela rubrica do Guia do Motion (aprova a partir de 9,0). Como o anúncio é animado e não tem pessoas filmadas, os pesos de letreiro 3D e de recorte foram para "fidelidade ao formato", como a rubrica manda.
+Nota: **9,2 de 10**, sem item bloqueante no arquivo HD. É uma autoavaliação pela rubrica do Guia do Motion (aprova a partir de 9,0). Como é um comercial, os pesos de letreiro 3D e de recorte foram para "fidelidade ao formato", como a rubrica manda.
 
-O som foi conferido por medição e por transcrição automática, não por ouvido humano. Ouça uma vez, com fone, antes de publicar.
+A imagem foi conferida por medição em todos os quadros e, a olho, em pranchas de quadros parados. O som foi conferido por medição e por transcrição automática, não por ouvido humano. Ouça uma vez, com fone, antes de publicar.
 
 ## Pontos fortes
 
-1. **Prende no primeiro quadro.** "Ei, Rio do Sul!" já aparece escrito e falado, com o personagem batendo no vidro da tela.
-2. **A ideia se explica sozinha.** A luz entra no prisma e saem seis agentes. Cada um faz uma parte do site e tem a sua fala.
-3. **Funciona sem som.** Todas as falas aparecem em balões, palavra por palavra, junto com a voz.
+1. **Parece um comercial, não uma animação.** As pessoas, as mãos e os comércios são filmagens reais; só o prisma é feito em 3D. A mesma cliente abre o vídeo procurando uma confeitaria e, depois, recebe a resposta no WhatsApp.
+2. **O prisma explica o serviço.** Um raio de luz entra, se divide em cores, e cada cor vira um agente com uma função: design, texto, fotos e código.
+3. **A oferta fica clara.** O preço ocupa o centro da tela por 7 segundos, e o telefone, por 5,5 segundos.
 
-## O que melhorar no próximo
+## O que pode melhorar
 
-1. Gravar as falas com uma pessoa da região. As vozes são sintéticas.
-2. Trocar os sites de exemplo por sites de clientes, com autorização: vira prova real.
-3. Se houver um número com DDD 47, usar esse número no cartão final. O 87 pode causar estranheza em Rio do Sul.
+1. **Voz:** é sintética. Uma locução gravada por uma pessoa ainda é o melhor caminho, e o projeto está pronto para a troca.
+2. **Imagens da região:** as pessoas e os comércios são de banco de imagens. Filmar clientes reais, com autorização, vira prova.
+3. **Sem som:** a frase "levar o cliente até o seu WhatsApp" é contada só pelas imagens, sem texto na tela.
 
 ## Medições dos arquivos finais
 
 | Item | HD | WhatsApp | Meta |
 | --- | --- | --- | --- |
-| Tamanho | 75,9 MB | 15,2 MB | WhatsApp até 16 MB |
-| Imagem | 1080×1920, 30 quadros/s | 1080×1920, 30 quadros/s | 1080×1920, 30 quadros/s |
-| Duração | 36,4 s | 36,4 s | até 60 s |
-| Vídeo | H.264, 16,4 Mbps, BT.709 | H.264, 3,2 Mbps, BT.709 | 16 Mbps na HD |
-| Volume médio | −14,1 LUFS | −14,2 LUFS | −14 ± 0,5 |
-| Pico | −2,0 dBTP | −1,7 dBTP | até −1 |
-| Fidelidade ao original, sem contar o grão (PSNR) | 42,8 a 46,7 dB | 40,5 a 44,2 dB | acima de 40 dB |
+| Tamanho | 66,2 MB | 14,7 MB | WhatsApp até 16 MB |
+| Imagem | 1080×1920, 24 quadros/s | 1080×1920, 24 quadros/s | 1080×1920 |
+| Duração | 31,5 s | 31,5 s | até 60 s |
+| Vídeo | H.264, 16,5 Mbps, BT.709 | H.264, 3,6 Mbps, BT.709 | 16 Mbps na HD |
+| Volume médio | −14,0 LUFS | −14,0 LUFS | −14 ± 0,5 |
+| Pico | −2,1 dBTP | −2,0 dBTP | até −1 |
+| Fidelidade à montagem (PSNR médio) | 47,0 dB | 44,9 dB | acima de 40 dB |
 
-A versão do WhatsApp fica abaixo dos 12 Mbps que a rubrica pede. É de propósito, para caber no limite do aplicativo.
+A versão do WhatsApp fica abaixo dos 12 Mbps que a rubrica pede. É de propósito, para caber no limite do aplicativo. Os 24 quadros por segundo são a cadência do cinema.
 
 ## O que foi conferido
 
-- **Quadros:** os 1.092 existem, nenhum repetido, preto ou corrompido. O trecho mais parado dura cerca de 1 segundo, no cartão final.
-- **Cortes:** as 15 trocas de cena foram vistas em pranchas de seis quadros, sem salto nem texto cortado.
-- **Falas:** todas entendidas pela transcrição automática, com duas trocas pequenas: "Abre um piscar" e "É, tá no ar".
-- **Mixagem:** a música fica pelo menos 13,4 dB abaixo da voz em todas as falas, e os efeitos, pelo menos 8,3 dB abaixo.
-- **Leitura:** o telefone fica 4,2 s na tela.
-- **Clarões:** no máximo 3 mudanças bruscas de claridade em 1 segundo, em medição aproximada. O limite usual para pessoas fotossensíveis é 6.
-- **Texto na tela:** sem erro de português.
+- **Quadros:** os 756 existem, nenhum repetido, preto ou corrompido.
+- **Cortes:** as 15 trocas de cena foram vistas em pranchas, sem salto nem texto cortado, e todas caem na batida da trilha.
+- **Texto na tela:** parado de verdade. O tremor medido é de no máximo 0,11 pixel, invisível.
+- **Fala:** a transcrição automática do arquivo final entendeu todas as palavras.
+- **Mixagem:** a música fica 14 dB abaixo da voz.
+- **Clarões:** no máximo 2 mudanças bruscas de claridade em 1 segundo, em medição aproximada. O limite usual para pessoas fotossensíveis é 6.
+- **Telefone:** só aparece (87) 98824-0460.
 
 ## Corrigido nesta revisão
 
-- Um recorte escuro sobre a placa "TÁ NO AR!", causado pelo brilho do letreiro.
-- Pontinhos brancos soltos no vidro do celular em 75 quadros, por um erro de arredondamento no motor 3D.
-- O cartão final ganhou 1,7 s, porque o telefone ficava só 2,4 s na tela.
+- A luz que chega ao prisma pulava de um quadro para o outro. Agora ela desliza.
+- As letras tremiam cerca de 0,3 pixel entre os quadros.
+- Um aviso em inglês na câmera do celular filmado foi apagado.
+- O sorriso da cliente agora vem logo depois da resposta no WhatsApp.
+- O pico do som passava do limite depois da compressão.
