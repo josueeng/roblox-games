@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+film/tex/
+film/quadros/
+film/audio/
+film/engine/*.o
+film/engine/*.so

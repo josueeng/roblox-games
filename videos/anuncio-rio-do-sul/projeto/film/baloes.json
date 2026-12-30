@@ -1,0 +1,285 @@
+{
+"01a": {
+"quem": "luz",
+"px": 118,
+"w": 1000,
+"linhas": [
+[
+"Ei,"
+],
+[
+"*Rio",
+"*do",
+"*Sul!"
+]
+]
+},
+"01b": {
+"quem": "luz",
+"px": 118,
+"w": 1000,
+"linhas": [
+[
+"Cadê",
+"o"
+],
+[
+"seu",
+"*site?"
+]
+]
+},
+"02a": {
+"quem": "luz",
+"px": 118,
+"w": 900,
+"linhas": [
+[
+"Relaxa."
+]
+]
+},
+"02b": {
+"quem": "luz",
+"px": 92,
+"w": 900,
+"linhas": [
+[
+"Eu",
+"trouxe"
+],
+[
+"a",
+"*equipe!"
+]
+]
+},
+"03": {
+"quem": "luz",
+"px": 118,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Bora",
+"construir!"
+]
+]
+},
+"04": {
+"quem": "design",
+"px": 88,
+"w": 900,
+"linhas": [
+[
+"Aqui,",
+"*feio"
+],
+[
+"não",
+"entra!"
+]
+]
+},
+"05": {
+"quem": "texto",
+"px": 88,
+"w": 900,
+"linhas": [
+[
+"Eu",
+"escrevo,"
+],
+[
+"você",
+"*vende."
+]
+]
+},
+"06": {
+"quem": "fotos",
+"px": 88,
+"w": 900,
+"linhas": [
+[
+"Hummm...",
+"essa"
+],
+[
+"deu",
+"até",
+"*fome!"
+]
+]
+},
+"07": {
+"quem": "codigo",
+"px": 88,
+"w": 900,
+"linhas": [
+[
+"Abre",
+"num"
+],
+[
+"*piscar",
+"de",
+"olhos!"
+]
+]
+},
+"08": {
+"quem": "zap",
+"px": 88,
+"w": 900,
+"linhas": [
+[
+"Clicou?",
+"Caiu"
+],
+[
+"no",
+"seu",
+"*zap!"
+]
+]
+},
+"09a": {
+"quem": "publicar",
+"px": 108,
+"w": 500,
+"linhas": [
+[
+"E..."
+]
+]
+},
+"09b": {
+"quem": "publicar",
+"px": 108,
+"w": 900,
+"linhas": [
+[
+"tá",
+"*no",
+"*ar!"
+]
+]
+},
+"10": {
+"quem": "design",
+"px": 88,
+"w": 950,
+"linhas": [
+[
+"Tá,",
+"mas",
+"tudo",
+"isso"
+],
+[
+"*por",
+"*quanto?"
+]
+]
+},
+"13a": {
+"quem": "luz",
+"px": 84,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Sites",
+"pra",
+"*Rio",
+"*do",
+"*Sul"
+],
+[
+"*e",
+"*região"
+]
+]
+},
+"12": {
+"quem": "luz",
+"px": 170,
+"w": 800,
+"linhas": [
+[
+"Só?!"
+]
+]
+},
+"n_loja": {
+"quem": "x",
+"cor": "#C4502B",
+"px": 92,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Site",
+"pra",
+"*loja"
+]
+]
+},
+"n_oficina": {
+"quem": "x",
+"cor": "#FF7A0A",
+"px": 92,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Site",
+"pra",
+"*oficina"
+]
+]
+},
+"n_salao": {
+"quem": "x",
+"cor": "#D9447C",
+"px": 92,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Site",
+"pra",
+"*salão"
+]
+]
+},
+"n_pousada": {
+"quem": "x",
+"cor": "#3E8E5A",
+"px": 92,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Site",
+"pra",
+"*pousada"
+]
+]
+},
+"n_pet": {
+"quem": "x",
+"cor": "#0FA3A0",
+"px": 92,
+"w": 1000,
+"tinta": "#fff",
+"linhas": [
+[
+"Site",
+"pra",
+"*pet&nbsp;shop"
+]
+]
+}
+}
