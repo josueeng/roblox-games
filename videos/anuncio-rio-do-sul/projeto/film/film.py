@@ -233,7 +233,7 @@ def noar(F,t):
     if x>0:
         impacto(F,t,M('press'),(0,0,2.45),COR['publicar'],5.,2.2); impacto(F,t,M('press')+.08,(0,0,2.45),(1,1,1),4.,1.4); confete(F,t,M('press')+.02,(0,.8,2.3),95,7.4,3,6.,1.15); F.glow((0,.9,2.4),3.8,np.array((2.2,1.4,3.4))*cai(x,.12))
         q=mola(x-.10,2.1,.38)
-        if x>.10: R=Rz(.10*osc(x-.2,1.6,.5)); C=V(0,mix(8.2,5.06,q),.75); on=1. if x>.52 or int(x*32)%2 else .25; F.slab(C,1.52,.40,.05,R,rc=.14,rb=.03,col=(.16,.02,.05),emis=.2); F.quad(C+R@V(0,0,.056),R@V(1.40,0,0),R@V(0,.342,0),'noar',tint=np.array((4.2,.55,.75))*on,coat=0); F.glow(C+V(0,0,.1),2.0,np.array((1.1,.10,.17))*on); [F.cap(C+R@V(sg*1.2,.39,0),C+R@V(sg*1.2,4,0),.014,col=ACO,metal=.6) for sg in(-1,1)]
+        if x>.10: R=Rz(.10*osc(x-.2,1.6,.5)); C=V(0,mix(8.2,5.06,q),.75); on=1. if x>.52 or int(x*32)%2 else .25; F.slab(C,1.52,.40,.05,R,rc=.14,rb=.03,col=(.16,.02,.05),emis=.2); F.quad(C+R@V(0,0,.056),R@V(1.40,0,0),R@V(0,.342,0),'noar',tint=np.array((4.2,.55,.75))*on,coat=0); F.glow(C+V(0,.1,-.45),2.3,np.array((1.25,.11,.19))*on); F.glow(C+V(0,0,.45),1.75,np.array((1.1,.10,.17))*on*.30); [F.cap(C+R@V(sg*1.2,.39,0),C+R@V(sg*1.2,4,0),.014,col=ACO,metal=.6) for sg in(-1,1)]
     p=F.proj(P['boca']); balao(F,t,'09a',815,455,COR['publicar'],alvo=(p[0]+150,p[1]-110),pal=pal('09a'),t1=M('press')-.10)
 
 # ================= 7. MONTAGEM =================
@@ -312,12 +312,12 @@ def regiao(F,t):
 
 # ================= 12. CARTAO FINAL =================
 def final(F,t):
-    u=t-T('final'); S=F.S; studio(F,1.); S['bgTop']=(1.05,1.07,1.09); S['bgBot']=(.92,.95,.97); S['envTop']=(.9,.95,1.); S['envBot']=(.6,.65,.7); S['floorCol']=(.80,.84,.87); S['floorRefl']=.35; S['poolGain']=.10; S['fog']=.05; S['amb']=.42; S['shadow']=.5; F.bl.clear(); F.cam2(V(0,2.74,1.2),4.45-.10*seg(u,0,4.8,lin),0,.02,30)
+    u=t-T('final'); S=F.S; studio(F,1.); S['bgTop']=(1.05,1.07,1.09); S['bgBot']=(.92,.95,.97); S['envTop']=(.9,.95,1.); S['envBot']=(.6,.65,.7); S['floorCol']=(.80,.84,.87); S['floorRefl']=.35; S['poolGain']=.10; S['fog']=.05; S['amb']=.42; S['shadow']=.5; F.bl.clear(); F.cam2(V(0,2.74,1.2),4.45-.10*max(u,0)/4.8,0,.02,30)
     td=[.10,.16,.22,.28,.34,.40]
     for i,n in enumerate(ORD):
-        x=u-td[i]; X=[-1.80,-1.22,-.70,.70,1.22,1.80][i]; Z=[1.9,1.45,2.15,2.15,1.45,1.9][i]; h=max(0,-x)*16; sq=.3*min(1,max(0,-x)*10) if x<0 else -.34*cai(x,.075)*math.cos(TAU*3*x); y2,s2=salto(t,T('final')+2.40+.05*i,.36,.24); y3,s3=salto(t,T('final')+3.90+.04*i,.34,.20); g=math.sin(t*9+i*1.3); up=seg(u,2.35+.05*i,2.5+.05*i)*(1-seg(u,3.2,3.5)); A=ator(F,t,n,(X,h+y2+y3,Z),size=.88,yaw=-.10*X,sq=sq+s2+s3,smile=1.2,hl=mix(V(-.60,.22,.18),V(-.56,.92+.08*g,.12),up),hr=mix(V(.60,.22,.18),V(.56,.92-.08*g,.12),up),gaze=(0,.5*(1-up)),pool=.6,emis=.26,hatCol=(.60,.70,.80))
+        x=u-td[i]; X=[-1.80,-1.22,-.70,.70,1.22,1.80][i]; Z=[1.9,1.45,2.15,2.15,1.45,1.9][i]; h=max(0,-x)*16; sq=.3*min(1,max(0,-x)*10) if x<0 else -.34*cai(x,.075)*math.cos(TAU*3*x); y2,s2=salto(t,T('final')+2.40+.05*i,.36,.24); y3,s3=salto(t,T('final')+3.90+.04*i,.34,.20) if u<4.8 else salto(t,T('final',13)-.02+.03*i,.40,.30); g=math.sin(t*9+i*1.3); up=seg(u,2.35+.05*i,2.5+.05*i)*(1-seg(u,3.2,3.5)) if u<4.8 else seg(u,13*B-.14+.03*i,13*B+.02+.03*i); A=ator(F,t,n,(X,h+y2+y3,Z),size=.88,yaw=-.10*X,sq=sq+s2+s3,smile=1.2,hl=mix(V(-.60,.22,.18),V(-.56,.92+.08*g,.12),up),hr=mix(V(.60,.22,.18),V(.56,.92-.08*g,.12),up),gaze=(0,.5*(1-up)),pool=.6,emis=.26,hatCol=(.60,.70,.80))
         if n=='design': oculos(F,A)
-    y,s=salto(t,T('final')+2.38,.38,.27); g=math.sin(t*12); x=u-.05; ator(F,t,'luz',(0,max(0,-x)*16+y+salto(t,T('final')+3.88,.36,.24)[0],2.55),size=1.0,sq=s-(.34*cai(x,.075)*math.cos(TAU*3*x) if x>0 else 0),hr=(.66,.86+.07*g,.2),hl=(-.60,.24,.2),smile=1.2,irid=1,emis=.30,halo=0)
+    y,s=salto(t,T('final')+2.38,.38,.27); g=math.sin(t*12); x=u-.05; ator(F,t,'luz',(0,max(0,-x)*16+y+salto(t,T('final')+3.88 if u<4.8 else T('final',13)-.03,.36 if u<4.8 else .42,.24 if u<4.8 else .34)[0],2.55),size=1.0,sq=s-(.34*cai(x,.075)*math.cos(TAU*3*x) if x>0 else 0),hr=(.66,.86+.07*g,.2),hl=(-.60,.24,.2),smile=1.2,irid=1,emis=.30,halo=0)
     cq=seg(u,.35,1.0,ss)*(1-seg(u,1.72,2.05,ss))
     if cq>.01: F.ui2(540+50*(u-1.1),985,1500,560,'arco',rot=-.30,op=cq,mode=2)
     e=lambda a,f=3.,z=.55:mola(u-a,f,z); a=e(.10); F.ui2(540,388,452*(.8+.2*a),282*(.8+.2*a),'logo',op=seg(u,.08,.26),mode=2)
@@ -327,8 +327,10 @@ def final(F,t):
     if u>1.90: F.ui2(540,846,590*q,76*q,'f_por'); q2=e(1.98,3.2,.42); F.ui2(540,1000,700*q2,268*q2,'r300cor'); q3=e(2.10); F.ui2(540,1160,760*q3,81*q3,'f_reg')
     x=u-3.05
     if 0<x<.62: F.ui2(110+860*io3(x/.62),1000,250,330,'glow',mode=1,cor=(1,1,1),op=.85*math.sin(PI*x/.62))
+    x=u-4.80
     a=2.32; q=e(a,3.,.66); 
     if u>a: pu=1+.022*math.sin((u-a)*TAU/B/2)*seg(u,a+.6,a+1.); F.ui2(540,1302,880*q*pu,150*q*pu,rad=75*q*pu,cor=hexl('#12B455'),sombra=-30); F.ui2(540,1302,900*q*pu*.94,150*q*pu*.94,'f_zap')
+    if 0<x<.62: F.ui2(130+820*io3(x/.62),1302,190,150,'glow',mode=1,cor=(1,1,1),op=.70*math.sin(PI*x/.62)) # brilho passa no botao
 
 CENAS=dict(gancho=gancho,equipe=equipe,prisma=prisma,pouso=pouso,design=obra,texto=obra,fotos=obra,codigo=obra,zap=obra,noar=noar,montagem=montagem,quanto=quanto,preco=preco,so=so,regiao=regiao,final=final)
 def build(F,t):

@@ -280,7 +280,7 @@ static void segment(const uniform Ctx &C, const uniform Lists &Ls, vec3 o, vec3 
           if (q->tex>=0){ c=texS(&C.tex[q->tex],q->lod,q->uv[0]+(q->uv[2]-q->uv[0])*(0.5f+0.5f*a),q->uv[1]+(q->uv[3]-q->uv[1])*(0.5f-0.5f*b)); }
           float m=1.0f; if (q->rad>0){ uniform float as=q->aspect; float x=abs(a)*as-(as-q->rad), y=abs(b)-(1.0f-q->rad); float mx=max(x,0.0f),my=max(y,0.0f); float dd=sq0(mx*mx+my*my)+min(max(x,y),0.0f)-q->rad; m=select(dd<=0,1.0f,0.0f); }
           float al=c.w*q->opacity*m; vec3 rgb={c.x,c.y,c.z}; rgb=rgb*V3(q->tint)*(q->gain*q->opacity*m);
-          if (q->mode==1) L=L+rgb*T; else { if (q->coat>0){ float ns=select(dn<0,1.0f,-1.0f); vec3 nn=n*ns; float f=0.04f+0.96f*pow(1.0f-abs(dn),5.0f); rgb=rgb+envL(C,o+d*t,refl(d,nn),1)*(f*q->coat*al); } L=L+rgb*T; T*=1.0f-al; } } } }
+          if (q->mode==1) L=L+rgb*T; else { if (q->coat>0){ float ns=select(dn<0,1.0f,-1.0f); vec3 nn=n*ns; float f=0.04f+0.96f*pow(max(1.0f-abs(dn),0.0f),5.0f); rgb=rgb+envL(C,o+d*t,refl(d,nn),1)*(f*q->coat*al); } L=L+rgb*T; T*=1.0f-al; } } } }
     else { // pilha de dispersao: letras formadas pela soma das cores do espectro
       uniform int NL=q->nl; vec3 DV=V3(q->disp); float dt=dot((vec3)DV,(vec3)n)*idn; vec3 s={0,0,0}; float amax=0;
       vec3 p0=o+d*t-V3(q->c); float a0=dot(p0,U)*iu,b0=dot(p0,V)*iv; vec3 dp=d*dt-DV; float da=dot(dp,U)*iu, db=dot(dp,V)*iv;

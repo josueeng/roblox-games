@@ -1,6 +1,6 @@
 """Linha do tempo: 13 quadros por tempo (138,46 BPM a 30 fps)."""
 FPS=30; Q=13; B=Q/FPS
-_c=[('gancho',6),('equipe',5),('prisma',4),('pouso',4),('design',5),('texto',4),('fotos',5),('codigo',4),('zap',4),('noar',5),('montagem',5),('quanto',4),('preco',3),('so',2),('regiao',9),('final',11)]
+_c=[('gancho',6),('equipe',5),('prisma',4),('pouso',4),('design',5),('texto',4),('fotos',5),('codigo',4),('zap',4),('noar',5),('montagem',5),('quanto',4),('preco',3),('so',2),('regiao',9),('final',15)]
 CENA={}; b=0
 for n,d in _c: CENA[n]=(b*B,(b+d)*B); b+=d
 NB=b; NF=b*Q; DUR=NF/FPS; ORDEM=[n for n,_ in _c]

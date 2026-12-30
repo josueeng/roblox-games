@@ -104,9 +104,9 @@ def compoe(m):
     s.rufo(e-1,e-.08,.55); s.baixo_(e-.5,'B2',.3,.9)
     # 11. assinatura
     g=e; s.bumbo(g,1.1); s.bat.p(g*B,crash(1.),.26,.1,.22); b=g
-    for c,n in(('C',2),('Am',2),('F',2),('G',2)): s.base(b,n,c,.92,4); s.cama(b,b+n,c,.75,1900,.03); b+=n
-    s.tema(g,TEMA[:12],.62,ass=.0,mar_=1.1,gl_=.55)
-    f=g+8; s.tema(f,[(0,.5,'G6'),(.5,.5,'B6'),(1.,1.35,'C7')],1.1); s.bumbo(f,1.); s.estalo(f+.5,.9,.6); s.baixo_(f,'G2',.4,1.); s.baixo_(f+.5,'B2',.4,1.); s.pluc(f,'G7',.9); s.pluc(f+.5,'G7',.9)
+    for c,n,q in(('C',2,4),('Am',2,4),('F',2,4),('G',2,4),('F',2,6),('G',2,6)): s.base(b,n,c,.92 if q<5 else .98,q); s.cama(b,b+n,c,.75,1900,.03); b+=n
+    s.tema(g,TEMA,.62,ass=.0,mar_=1.1,gl_=.55); s.tema(g+8,[(a-4,d,n) for a,d,n in TEMA if a>=4],1.05) # depois da ultima fala o assobio volta
+    f=g+12; s.tema(f,[(0,.5,'G6'),(.5,.5,'B6'),(1.,1.35,'C7')],1.1); s.bumbo(f,1.); s.estalo(f+.5,.9,.6); s.baixo_(f,'G2',.4,1.); s.baixo_(f+.5,'B2',.4,1.); s.pluc(f,'G7',.9); s.pluc(f+.5,'G7',.9)
     s.bumbo(f+1,1.2); s.bat.p((f+1)*B,crash(1.,1.4),.24,0,.22); s.baixo_(f+1,'C2',1.1,1.15); s.sopro(f+1,('E4','G4','C5'),.30,.75); s.cama(f+1,f+2.1,'C',.9,2000,.02); s.pluc(f+1,'C',1.); [s.gl(f+1+.08*i,n,.8,.1*i) for i,n in enumerate(('C6','E6','G6','C7'))]
     # bombeio leve do bumbo sobre baixo e cama
     n=len(s.bax.x); dk=np.ones(n)
