@@ -1,0 +1,1 @@
+print(Fiado só amanhã)

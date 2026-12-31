@@ -1,0 +1,15 @@
+Python na Ignorância | Aula 1: Manda
+
+Tu tá há quanto tempo dizendo que vai aprender a programar? 😤
+
+Seu Paciência não tem paciência, mas ensina. Do zero, em 1 minuto por aula.
+
+Aula 1: mandar o computador falar.
+Procura "python online" no celular e digita:
+print("Fiado só amanhã")
+
+📝 Dever de casa: manda ele mostrar o teu nome. Deu erro? Conta aqui nos comentários.
+
+👉 Segue, que a aula 2 já vem aí e eu não chamo duas vezes. 🫏
+
+#python #programação #aprenderaprogramar #humor #nordeste

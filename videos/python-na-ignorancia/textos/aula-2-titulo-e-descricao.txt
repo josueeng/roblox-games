@@ -1,0 +1,20 @@
+Python na Ignorância | Aula 2: Guarda
+
+Lata sem nome é perigo. Código também. 🥫
+
+Seu Paciência continua sem paciência, mas a aula tá boa.
+
+Aula 2: guardar as coisas em variável. Digita aí:
+preco = 5
+cliente = "Juninho"
+quantidade = 3
+conta = preco * quantidade
+print(cliente, "deve", conta)
+
+Nome de lata não tem espaço. E vai sem cedilha, que isso aqui não é poesia.
+
+📝 Dever de casa: bota a tua idade numa lata.
+
+👉 Não viu a aula 1? Volta lá, que eu espero. Mentira, não espero. 🫏
+
+#python #programação #aprenderaprogramar #humor #nordeste
