@@ -88,7 +88,7 @@ def trata(x, pres=5., ar=6., grave=-5., exc=.0, sal=-26.):
 if __name__ == '__main__':
     import sys
     V = dict(v0=None, v1=dict(pres=3.5, ar=4., grave=-4.), v2=dict(pres=6., ar=7.5, grave=-5.), v3=dict(pres=6., ar=6., grave=-5., exc=.5), v4=dict(pres=8., ar=10., grave=-6.))
-    x, sr = sf.read('../voz3/locucao.wav'); x = x[:int(29.6 * SR)]
+    x, sr = sf.read('../voz/b1.wav'); x = x[:int(29.6 * SR)]
     for k, p in V.items():
         y, a, b = trata(x, **p) if p else (np.stack([x, x], 1) * .3, 0, 0)
         y = y / np.abs(y).max() * .8; sf.write(f'{k}.wav', y.mean(1), SR); print(k, 'compressao p95 %.1f dB, de-esser max %.1f dB' % (a, b))

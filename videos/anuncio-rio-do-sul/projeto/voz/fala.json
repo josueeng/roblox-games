@@ -1,0 +1,11 @@
+[
+ {
+  "n": "b1",
+  "t": "Quem faz com capricho merece ser encontrado. Por isso, vários agentes constroem o seu site ao mesmo tempo. Enquanto um cuida do design, outro escreve os textos, outro prepara as fotos, e outro programa. Pronto. O cliente encontra, gosta, e já pede pelo WhatsApp. Tudo isso por apenas trezentos reais, para Rio do Sul e região. Mandacódex. Chame no WhatsApp e seja encontrado.",
+  "seed": 801,
+  "steps": 14,
+  "reference_wav_path": "amostra.wav",
+  "prompt_wav_path": "amostra.wav",
+  "prompt_text": "O seu próximo cliente está procurando agora. Ele vai encontrar você? Vários agentes constroem o seu site. Ao mesmo tempo."
+ }
+]

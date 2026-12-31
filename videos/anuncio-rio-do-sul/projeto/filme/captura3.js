@@ -1,0 +1,16 @@
+// captura as camadas graficas com desfoque de movimento. node captura3.js MODO parte partes q0 q1    LISTA=1,2 node captura3.js MODO
+const {chromium}=require('playwright'),fs=require('fs'),{spawn}=require('child_process'),S=require('path').resolve(__dirname,'..'),V=S+'/filme';
+const [MODO,pa='0',ps='1',q0='0',q1='672']=process.argv.slice(2),FPS=24,T=JSON.parse(fs.readFileSync(V+'/tempo.json','utf8')),QD=JSON.parse(fs.readFileSync(V+'/quad.json','utf8')),PT=JSON.parse(fs.readFileSync(V+'/pontos.json','utf8'));
+const LI=process.env.LISTA?process.env.LISTA.split(',').map(Number):null,UM=!!process.env.UM,out=V+'/'+(process.env.SAIDA||'cam')+'/'+MODO;
+(async()=>{const wa=fs.readFileSync(S+'/fonts/node_modules/simple-icons/icons/whatsapp.svg','utf8').match(/ d="([^"]+)"/)[1],[W,H,E]=MODO=='pg'?[390,859,2]:[1080,1920,1];
+ const medir=`const SEL='.ln>span,.cur,.cc,#edi,#bal,#logo,#num,#bri,.ft,#site,#conv,.w,.blo,#sel,.chip,#f0b,#onda,#okk,#nota';
+ function mede(t){draw(t);const r=[];for(const e of document.querySelectorAll(SEL)){const s=getComputedStyle(e);if(s.visibility=='hidden'||+s.opacity<.02){r.push(null);continue}const b=e.getBoundingClientRect(),c=e.id=='f0b'?[...s.clipPath.matchAll(/[\\d.]+/g)].map(x=>+x[0]*3.9):[];r.push(b.bottom<-50||b.top>innerHeight+50||b.width<1?null:[b.left,b.top,b.right,b.bottom,...c])}return r}
+ function anda(a,b){const x=mede(a),y=mede(b);let d=0;x.forEach((p,i)=>{const q=y[i];if(p&&q)for(let k=0;k<Math.min(p.length,q.length);k++)d=Math.max(d,Math.abs(p[k]-q[k]))});return d}`;
+ const html=`<!doctype html><meta charset="utf-8"><style>${fs.readFileSync(S+'/ui/base.css','utf8')}${fs.readFileSync(V+'/ui3.css','utf8')}</style><body><script>const MODO='${MODO}',WAP=${JSON.stringify(wa)},FOTO='file://${S}/foto/',LOGO='file://${S}/ui/logo.png',TEMPO=${JSON.stringify(T)},QUAD=${JSON.stringify(QD)},ARCO=${JSON.stringify(PT.arco)},MESA=${JSON.stringify(PT.mesa)};${fs.readFileSync(S+'/ui/site.js','utf8').split('const CX=')[0]};${fs.readFileSync(V+'/ui3.js','utf8')};${medir};monta();</script>`;
+ const f=`${V}/_cap_${MODO}_${LI?'l':pa}.html`; fs.writeFileSync(f,html); const b=await chromium.launch(),p=await b.newPage({viewport:{width:W,height:H},deviceScaleFactor:E}); p.on('pageerror',e=>console.log('ERRO',e.message));
+ await p.goto('file://'+f); await p.evaluate(()=>document.fonts.ready); await p.evaluate(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>console.log('img')))));
+ const py=spawn('python3',[V+'/acumula.py',out,MODO],{stdio:['pipe','inherit','inherit']}),manda=async(m,buf)=>{const a=Buffer.from(JSON.stringify(m)),h=Buffer.alloc(8);h.writeUInt32LE(a.length,0);h.writeUInt32LE(buf.length,4);if(!py.stdin.write(Buffer.concat([h,a,buf])))await new Promise(r=>py.stdin.once('drain',r))};
+ let c=0,tot=0,mx=0; const esc=MODO=='pg'?1.6:1;
+ for(const q of LI||[...Array(+q1-+q0).keys()].map(i=>i+ +q0).filter(q=>q%+ps==+pa)){ const d=esc*await p.evaluate(([a,b])=>anda(a,b),[q/FPS+1e-5,(q+.5)/FPS]),n=UM||d<.5?1:Math.min(26,Math.max(3,Math.ceil(d/3.8)+1));
+  for(let j=0;j<n;j++){await p.evaluate(t=>draw(t),(q+j/n*.5)/FPS+1e-5);await manda({q,j,n},await p.screenshot({omitBackground:true}))} c++;tot+=n;mx=Math.max(mx,n)}
+ py.stdin.end(); await new Promise(r=>py.on('close',r)); console.log('CAPTURA3_OK',MODO,pa,'quadros',c,'imagens',tot,'maximo',mx); await b.close();})();
