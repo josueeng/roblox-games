@@ -54,7 +54,11 @@ Título: **Python na Ignorância | Aula 3: Pergunta**
 > Dois guaranás: vinte e dois mil reais. Culpa de quem esqueceu o int. 🧾
 >
 > Aula 3: o computador pergunta e tu responde. Digita aí:
+> preco = 5
+> nome = input("Quem é? ")
 > quantos = int(input("Quantos? "))
+> conta = quantos * preco
+> print(nome, "deve", conta)
 >
 > Tudo que entra no input é texto. Bota int na frente, que vira número.
 >
@@ -71,6 +75,8 @@ Título: **Python na Ignorância | Aula 4: Decide**
 > Tem dinheiro, leva. Não tem, rua! 🚪
 >
 > Aula 4: ensinar o computador a decidir. Digita aí:
+> conta = 10
+> dinheiro = int(input("Quanto tu tem? "))
 > if dinheiro >= conta:
 >     print("Pode levar")
 > else:
@@ -91,6 +97,8 @@ Título: **Python na Ignorância | Aula 5: Repete**
 > Eu já te disse isso mil vezes. Agora quem vai dizer é o computador. 🔁
 >
 > Aula 5: repetir sem cansar. Digita aí:
+> nome = "Juninho"
+> conta = 10
 > while conta > 0:
 >     print("Paga,", nome)
 >     conta = conta - 5

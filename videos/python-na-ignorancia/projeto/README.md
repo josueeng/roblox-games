@@ -6,15 +6,17 @@ Código que gera os vídeos do zero. Tudo roda na CPU.
 |---|---|
 | `roteiro.py` | Falas das 5 aulas, com quem fala e o tom de cada uma |
 | `direcao.py` | Direção: planos de câmera, código na lousa, letreiros, sons e paradas da música, tudo preso às palavras faladas |
-| `voz.py`, `tempo.py` | Pedido das vozes e montagem da linha do tempo, com o instante de cada palavra |
+| `voz.py`, `outra_voz.py`, `tempo.py` | Pedido das vozes, tomadas extras e montagem da linha do tempo, com o instante de cada palavra. Se passar de 1 minuto, encurta primeiro os silêncios e só depois acelera um pouco a fala |
 | `pede_fala.py`, `fala_aula.sh` | Pedido dos vídeos em que os personagens falam |
-| `detalhe.py` | Leva a textura da foto (pele, palha, tecido) para o vídeo da fala |
+| `cuida_falas.py`, `refaz.sh`, `escolhe.sh` | Medem cada vídeo de fala, geram de novo os que saíram moles e trocam pelo melhor |
+| `detalhe.py`, `grade_local.py` | Levam a textura da foto (pele, palha, tecido) para o vídeo da fala e tiram o pontilhado que o gerador deixa a cada 24 quadros |
 | `nitidez.py` | Amplia as fotos e separa a pessoa do fundo |
 | `quadro.py`, `lousa.py` | Lousa com código, folhetos de cordel, varal e letreiros |
 | `filme.py` | Montador: gera cada quadro do vídeo |
 | `baiao.py`, `som.py` | Baião da série, tocado nota a nota com instrumentos gravados, e mixagem |
 | `final.sh`, `confere.py` | Arquivo final e conferência automática |
-| `capa.py` | Capas |
+| `fecha_aula.sh` | Aula inteira depois das vozes: falas em vídeo, montagem e conferência |
+| `capa.py`, `textos.py` | Capas; título e descrição de cada aula a partir de `publicar.md` |
 | `codigo/` | Programas ensinados nas aulas, com o teste que roda todos (`testa.py`) |
 
 ## Ferramentas e licenças

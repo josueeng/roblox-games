@@ -1,0 +1,19 @@
+Python na Ignorância | Aula 4: Decide
+
+Tem dinheiro, leva. Não tem, rua! 🚪
+
+Aula 4: ensinar o computador a decidir. Digita aí:
+conta = 10
+dinheiro = int(input("Quanto tu tem? "))
+if dinheiro >= conta:
+    print("Pode levar")
+else:
+    print("Rua!")
+
+Olho no espaço do começo da linha: quem tá pra dentro obedece ao if.
+
+📝 Dever de casa: faz ele decidir se tu merece sobremesa.
+
+👉 Segue, que na aula 5 ele vai repetir por mim. Eu já cansei. 🫏
+
+#python #programação #aprenderaprogramar #humor #nordeste

@@ -1,6 +1,6 @@
 # Onde está o rosto em cada foto (pixels da imagem 768x1360): corte = quadrado que fala (x, y, lado); rosto = (centro x, centro y, meia altura); topo = até onde a parede de cima é limpa
 PLACAS = {
- 'sp_hook': dict(corte=(55, 165, 680), rosto=(395, 590, 205), topo=160),
+ 'sp_hook': dict(corte=(55, 165, 680), rosto=(395, 590, 205), topo=160, segura=[(30, 905), (30, 700), (110, 656), (190, 636), (240, 632), (286, 644), (312, 688), (328, 752), (344, 806), (440, 832), (440, 905)]),   # segura: a mão apontada perto da lente fica a da foto
  'sp_base': dict(corte=(142, 212, 478), rosto=(388, 490, 145), topo=160),
 }
 PLACAS['sp_lado'] = dict(corte=(149, 208, 482), rosto=(386, 495, 145), topo=165)

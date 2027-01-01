@@ -1,6 +1,7 @@
 # Nitidez da fala sem inventar pele: leva a textura fina da foto (em 2x) para cada quadro do vídeo, guiada por fluxo óptico.
 # uso: detalhe.py a.mp4 b.mp4 ...   (entrada em fala/bruto, saída em fala/)
 import sys, os, time, subprocess as sp, numpy as np, cv2
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import grade_local
 AQ = os.path.dirname(os.path.abspath(__file__)); cv2.setNumThreads(int(os.environ.get('T', '1')))
 def borra(x, s): return cv2.GaussianBlur(x, (0, 0), s)
 def sem_grade(q, passo=8, r0=6, r1=9, r2=16, tol=1.6):   # tira a grade do decodificador (período de 8 px e harmônicos): só o que passa da vizinhança de cada ponto do espectro
@@ -27,11 +28,14 @@ def grava(o, lado):
     return sp.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{lado}x{lado}', '-r', '25', '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '10', '-pix_fmt', 'yuv444p', o], stdin=sp.PIPE)
 def faz(f, alta, o, lado=1024):
     t = time.time(); c = cv2.VideoCapture(f); N = int(c.get(7)); X = Textura(alta, lado); e = grava(o + '.tmp.mp4', lado)
-    for i in range(N):
+    Q = []
+    while True:
         ok, q = c.read()
         if not ok: break
-        e.stdin.write(X.quadro(q)[0].tobytes())
-    e.stdin.close(); assert e.wait() == 0; os.replace(o + '.tmp.mp4', o); print(os.path.basename(o), N, '%.0fs (%.2fs por quadro)' % (time.time() - t, (time.time() - t) / max(1, N)), flush=True)
+        Q.append(q)
+    G = grade_local.quais(Q)   # emenda dos blocos: tira a grade só nesses quadros, por região
+    for i, q in enumerate(Q): e.stdin.write(X.quadro(grade_local.limpa(q) if i in G else q)[0].tobytes())
+    e.stdin.close(); assert e.wait() == 0; os.replace(o + '.tmp.mp4', o); print(os.path.basename(o), N, 'grade em', G, '%.0fs (%.2fs por quadro)' % (time.time() - t, (time.time() - t) / max(1, N)), flush=True)
 if __name__ == '__main__':
     sys.path.insert(0, AQ); from placas import PLACAS
     for f in sys.argv[1:]:

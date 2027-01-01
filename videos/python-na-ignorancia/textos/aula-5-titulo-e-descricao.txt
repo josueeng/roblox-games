@@ -1,0 +1,18 @@
+Python na Ignorância | Aula 5: Repete
+
+Eu já te disse isso mil vezes. Agora quem vai dizer é o computador. 🔁
+
+Aula 5: repetir sem cansar. Digita aí:
+nome = "Juninho"
+conta = 10
+while conta > 0:
+    print("Paga,", nome)
+    conta = conta - 5
+
+Se tirar a última linha, ele cobra pra sempre. Ctrl C resolve o programa. A dívida, não.
+
+📝 Dever de casa: manda essa aula pra um amigo. Se tu ainda tiver um.
+
+👉 Quer a aula 6? Pede aqui nos comentários. Com educação, que eu sou sensível. 🫏
+
+#python #programação #aprenderaprogramar #humor #nordeste

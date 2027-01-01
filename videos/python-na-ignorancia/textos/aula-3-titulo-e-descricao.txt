@@ -1,0 +1,18 @@
+Python na Ignorância | Aula 3: Pergunta
+
+Dois guaranás: vinte e dois mil reais. Culpa de quem esqueceu o int. 🧾
+
+Aula 3: o computador pergunta e tu responde. Digita aí:
+preco = 5
+nome = input("Quem é? ")
+quantos = int(input("Quantos? "))
+conta = quantos * preco
+print(nome, "deve", conta)
+
+Tudo que entra no input é texto. Bota int na frente, que vira número.
+
+📝 Dever de casa: pergunta a idade da tua sogra. Boa sorte.
+
+👉 Segue, que na aula 4 o computador aprende a dizer não. 🫏
+
+#python #programação #aprenderaprogramar #humor #nordeste

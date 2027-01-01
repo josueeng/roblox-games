@@ -1,7 +1,7 @@
 # Python na Ignorância: roteiro das 5 aulas (Módulo 1). SP = Seu Paciência, J = Juninho.
 # cada fala: (id, quem, texto falado, direção de voz). 'leg' troca o texto da legenda quando a escrita falada é diferente.
 # palavras em inglês escritas do jeito que ele fala (só para a voz)
-FALADO = {'`print`': 'print', '`input`': 'ínput', '`int`': 'int', '`if`': 'if', '`else`': 'élse', '`for`': 'fór', '`while`': 'uáile', 'Ctrl': 'Control'}
+FALADO = {'`print`': 'print', '`input`': 'ínput', '`int`': 'int', '`if`': 'ífi', '`else`': 'élse', '`for`': 'fór', '`while`': 'uáile', 'Ctrl': 'Control'}
 AULAS = [
  dict(n=1, verbo='MANDA', cmd='print', falas=[
   ('a', 'SP', 'Ei! Para esse dedo! Já andou mais que jumento em dia de feira, e não aprendeu nada!', 'gritando, dando bronca, rápido'),
@@ -50,7 +50,7 @@ AULAS = [
  dict(n=4, verbo='DECIDE', cmd='if / else', falas=[
   ('a', 'J',  'Seu Paciência, vende fiado?', 'tímido, pedindo'),
   ('b', 'SP', 'Se tem dinheiro, leva. Se não tem, rua! Pronto. Tu acabou de aprender `if` e `else`.', 'gritando, depois seco'),
-  ('c', 'SP', '`if` é se. `else` é senão.', 'explicando, firme'),
+  ('c', 'SP', '`if` quer dizer se. E `else` quer dizer senão.', 'explicando, firme'),
   ('d', 'SP', 'Se o dinheiro for maior ou igual à conta, pode levar. Senão, rua!', 'ditando rápido'),
   ('m', 'SP', 'Maior ou igual, viu? Se botar só maior, quem tem o dinheiro contado morre de sede.', 'explicando, debochado'),
   ('e', 'SP', 'E olha esse espaço aqui. Quem tá pra dentro, obedece ao `if`. Quem tá pra fora, não se mete.', 'explicando, impaciente'),

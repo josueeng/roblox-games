@@ -1,7 +1,7 @@
 #!/bin/bash
 # refaz clipes de fala fracos com outras sementes, em fala/cand (o clipe em uso não muda). uso: refaz.sh N "clipe clipe" "semente semente" [linhas de execução]
 A=$(cd "$(dirname "$0")" && pwd); S=/tmp/claude-0/s/656662862081/scratchpad; PY="$S/tts/venv/bin/python"; export PYTHONPATH=$S/img/pkgs; mkdir -p $A/fala/cand
-PED=$A/fala/cand/pedido_$1_$(date +%s).json; $PY - "$A/fala/pedido_a$1.json" "$2" "$3" $PED <<'PYEOF' || exit 1
+PED=$A/fala/cand/pedido_$1_$(date +%s)_$$.json; $PY - "$A/fala/pedido_a$1.json" "$2" "$3" $PED <<'PYEOF' || exit 1
 import sys, json
 J = {j['n']: j for j in json.load(open(sys.argv[1]))}; O = []
 for n in sys.argv[2].split():
