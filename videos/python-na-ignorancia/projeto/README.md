@@ -17,6 +17,7 @@ Código que gera os vídeos do zero. Tudo roda na CPU.
 | `final.sh`, `confere.py` | Arquivo final e conferência automática |
 | `fecha_aula.sh` | Aula inteira depois das vozes: falas em vídeo, montagem e conferência |
 | `capa.py`, `textos.py` | Capas; título e descrição de cada aula a partir de `publicar.md` |
+| `capa_pagina.py`, `simula_pagina.py` | Capa e foto de perfil da página no Facebook; prévia com os cortes do celular e do computador |
 | `codigo/` | Programas ensinados nas aulas, com o teste que roda todos (`testa.py`) |
 
 ## Ferramentas e licenças

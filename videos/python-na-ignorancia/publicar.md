@@ -2,7 +2,7 @@
 
 Poste na ordem, uma aula por vez. Cada vídeo termina anunciando o próximo.
 
-**Antes de postar, ligue o rótulo de IA do Instagram.** Os personagens e as vozes foram gerados por computador e parecem reais. A regra do Instagram pede esse aviso, e vídeo realista sem ele pode deixar de ser recomendado para quem não segue o perfil.
+**Antes de postar, ligue o rótulo de IA, no Instagram e no Facebook.** Os personagens e as vozes foram gerados por computador e parecem reais. As duas redes pedem esse aviso, e vídeo realista sem ele pode deixar de ser recomendado para quem não segue a página. No Facebook, página que mostra sempre uma pessoa gerada por IA também precisa do rótulo "Página gerada por IA".
 
 Use a capa da pasta `capas/` (o título fica dentro do recorte da grade).
 

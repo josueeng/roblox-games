@@ -18,6 +18,7 @@ Série de vídeos verticais de até 1 minuto. **Seu Paciência** (Paciência é 
 |---|---|
 | `aulas/` | `aula-N.mp4` em 1080x1920, comprimida para caber no GitHub. A versão de qualidade máxima (12 Mb/s) foi entregue na conversa e pode ser refeita com `projeto/final.sh` |
 | `capas/` | Capa de cada aula |
+| `pagina/` | Capa (16:9) e foto de perfil da página no Facebook |
 | `textos/` | Título e descrição com hashtags de cada aula, prontos para copiar |
 | `codigo/` | Os programas que aparecem nos vídeos. `python3 testa.py` roda todos e confere o resultado |
 | `publicar.md` | Como publicar a série e todos os textos juntos |
@@ -34,4 +35,4 @@ Série de vídeos verticais de até 1 minuto. **Seu Paciência** (Paciência é 
 | 9 | AGUENTA | `try` e `except` | O cliente que responde "um monte" quando se pergunta quantos |
 | 10 | ANOTA | arquivo | O caderno do fiado que não se perde |
 
-Personagens e vozes foram gerados por computador. Nenhuma pessoa real aparece ou teve a voz copiada. A música é um baião original da série, montado com instrumentos gravados de licença livre, sem crédito obrigatório. Ligue o rótulo de IA do Instagram antes de publicar.
+Personagens e vozes foram gerados por computador. Nenhuma pessoa real aparece ou teve a voz copiada. A música é um baião original da série, montado com instrumentos gravados de licença livre, sem crédito obrigatório. Ligue o rótulo de IA antes de publicar, no Instagram e no Facebook. No Facebook, a página também precisa do rótulo "Página gerada por IA".
