@@ -82,7 +82,7 @@ Título: **Python na Ignorância | Aula 4: Decide**
 > else:
 >     print("Rua!")
 >
-> Olho no espaço do começo da linha: quem tá pra dentro obedece ao if.
+> Olho nos 4 espaços antes do print: quem tá pra dentro obedece ao if.
 >
 > 📝 Dever de casa: faz ele decidir se tu merece sobremesa.
 >
@@ -103,7 +103,7 @@ Título: **Python na Ignorância | Aula 5: Repete**
 >     print("Paga,", nome)
 >     conta = conta - 5
 >
-> Se tirar a última linha, ele cobra pra sempre. Ctrl C resolve o programa. A dívida, não.
+> Quem tá dentro do while leva 4 espaços na frente. Se tirar a última linha, ele cobra pra sempre. Ctrl C resolve o programa. A dívida, não.
 >
 > 📝 Dever de casa: manda essa aula pra um amigo. Se tu ainda tiver um.
 >

@@ -9,7 +9,7 @@ while conta > 0:
     print("Paga,", nome)
     conta = conta - 5
 
-Se tirar a última linha, ele cobra pra sempre. Ctrl C resolve o programa. A dívida, não.
+Quem tá dentro do while leva 4 espaços na frente. Se tirar a última linha, ele cobra pra sempre. Ctrl C resolve o programa. A dívida, não.
 
 📝 Dever de casa: manda essa aula pra um amigo. Se tu ainda tiver um.
 

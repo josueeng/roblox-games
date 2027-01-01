@@ -10,7 +10,7 @@ if dinheiro >= conta:
 else:
     print("Rua!")
 
-Olho no espaço do começo da linha: quem tá pra dentro obedece ao if.
+Olho nos 4 espaços antes do print: quem tá pra dentro obedece ao if.
 
 📝 Dever de casa: faz ele decidir se tu merece sobremesa.
 
